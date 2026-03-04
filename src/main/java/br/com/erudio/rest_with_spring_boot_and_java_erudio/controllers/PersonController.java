@@ -1,6 +1,6 @@
 package br.com.erudio.rest_with_spring_boot_and_java_erudio.controllers;
 
-import br.com.erudio.rest_with_spring_boot_and_java_erudio.PersonServices;
+import br.com.erudio.rest_with_spring_boot_and_java_erudio.services.PersonServices;
 import br.com.erudio.rest_with_spring_boot_and_java_erudio.model.Person;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.MediaType;
